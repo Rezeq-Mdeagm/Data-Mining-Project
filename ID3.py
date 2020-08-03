@@ -2,6 +2,11 @@ import pandas as pd
 import numpy as np
 from Entropy import InfoGain
 import random
+'''
+Omar Hmdea 222222222
+Iz Adeeb Alkoran 333333333
+Reziq Abu Mdeagm 111111111
+'''
 
 def read_structure(FileName):
     '''

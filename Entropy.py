@@ -1,6 +1,11 @@
 from math import log
 import numpy as np
 
+'''
+Omar Hmdea 222222222
+Iz Adeeb Alkoran 333333333
+Reziq Abu Mdeagm 111111111
+'''
 
 def entropy(list):
     '''

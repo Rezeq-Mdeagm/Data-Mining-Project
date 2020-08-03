@@ -1,3 +1,9 @@
+'''
+Omar Hmdea 222222222
+Iz Adeeb Alkoran 333333333
+Reziq Abu Mdeagm 111111111
+'''
+
 class EntropyTree:
     '''
     tree contain data frame and
